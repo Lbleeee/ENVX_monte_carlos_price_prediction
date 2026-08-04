@@ -145,7 +145,7 @@ pip install yfinance numpy pandas matplotlib
 Run the script:
 
 ```bash
-python monte_carlo_envx.py
+python Envx_price_prediction.py
 ```
 
 ---
